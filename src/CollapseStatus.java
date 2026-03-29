@@ -1,0 +1,5 @@
+public enum CollapseStatus {
+	COLLAPSED_VALUES,
+	COLLAPSED_NO_VALUES,
+	RAN_INTO_CONFLICT
+}
